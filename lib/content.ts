@@ -23,7 +23,7 @@ export const proof: Record<string, { figure: string; text: string }> = {
   team: { figure: "7–8 people", text: "supervised across stock, dispatch, cash and service" },
   customers: { figure: "15,000+ customers", text: "served by the distributorship" },
   tests: { figure: "500+ test scenarios and cases", text: "designed and run at Keka" },
-  stock: { figure: "Stock control", text: "with the physical count matched to system records" },
+  stock: { figure: "Inventory reconciliation", text: "with the physical count matched to system records" },
   tools: { figure: "Azure DevOps and VSTS", text: "used to track and validate defects" },
   degree: { figure: "PGDM", text: "at IMT Ghaziabad, class of 2028" },
   btech: { figure: "B.Tech", text: "in Computer Science and Communication Engineering, 82.3%" },
@@ -126,9 +126,9 @@ export const hpMetrics: { label: string; value: string | null }[] = [
 ];
 
 export const skills = [
-  { id: "stock", name: "Inventory control", proof: "Matched physical stock against system records and maintained the stock registers at HP Gas." },
+  { id: "stock", name: "Inventory management", proof: "Reconciled inventory at HP Gas: matched physical stock against system records and maintained the stock registers." },
   { id: "team", name: "Team supervision", proof: "Supervised 7–8 employees at the HP Gas distributorship." },
-  { id: "dispatch", name: "Dispatch and service", proof: "Oversaw dispatch and customer service for a distributorship with 15,000+ customers." },
+  { id: "dispatch", name: "Dispatch and customer service", proof: "Oversaw dispatch and customer service for a distributorship with 15,000+ customers." },
   { id: "cash", name: "Cash management", proof: "Oversaw cash management as Operations Manager." },
   { id: "growth", name: "Customer growth", proof: "Introduced outreach and cross-selling that raised refill frequency and safety accessory sales." },
   { id: "testing", name: "Quality testing", proof: "Designed and ran 500+ test scenarios and cases at Keka, covering functional and regression testing." },

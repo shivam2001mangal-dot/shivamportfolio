@@ -61,8 +61,9 @@ function Home() {
           <h1 className="display text-[clamp(2.7rem,min(6.4vw,11vh),6.6rem)]">Your supply chain is missing a link.</h1>
           <div className="mt-6 grid gap-x-16 gap-y-6 lg:grid-cols-[1.1fr_1fr]">
             <p className="lead">
-              I&rsquo;m Shivam Mangal. I spent 41 months running operations at an HP Gas distributorship serving 15,000+
-              customers. Now I&rsquo;m a PGDM student at IMT Ghaziabad, looking for a summer internship.
+              I&rsquo;m Shivam Mangal. I spent 41 months as Operations Manager of an HP Gas distributorship serving 15,000+
+              customers. Now I&rsquo;m a PGDM student at IMT Ghaziabad, looking for a summer internship in operations and
+              supply chain management.
             </p>
             <div>
               <fieldset>
@@ -97,10 +98,11 @@ function About() {
           <div className="prose">
             <p>
               I&rsquo;m an engineer who went into distribution. I studied computer science and communication engineering,
-              then tested HR software for five months. After that I spent 41 months managing an LPG distributorship.
+              then tested HR software for five months. After that I spent 41 months in distribution operations, managing an LPG
+              distributorship.
             </p>
             {whyTheMove ? <p>{whyTheMove}</p> : <Gap>Why I made that move: two sentences from Shivam</Gap>}
-            <p>Now I&rsquo;m at IMT Ghaziabad, building a career in operations and supply chain.</p>
+            <p>Now I&rsquo;m at IMT Ghaziabad, building a career in operations and supply chain management.</p>
           </div>
         </div>,
       ]}
@@ -142,7 +144,8 @@ function StockCount() {
     <div>
       <h3 className="display h2">The register says 24. Count the yard.</h3>
       <p className="prose">
-        Matching physical stock to system records was part of my job. Here&rsquo;s a ten-second version of it.
+        Inventory reconciliation, matching physical stock to system records, was part of my job. Here&rsquo;s a ten-second
+        version of it.
       </p>
       <div className="mt-6 flex gap-3">
         {[22, 23, 24].map((n) => (
@@ -164,7 +167,7 @@ function StockCount() {
         {answer === null
           ? "An illustration, not real stock data."
           : answer === 23
-            ? "23. One was missing, and you found it before dispatch did. That’s stock reconciliation."
+            ? "23. One was missing, and you found it before dispatch did. That’s inventory reconciliation."
             : "Look again. The yard doesn’t match the register."}
       </p>
     </div>
@@ -188,7 +191,7 @@ function HpGas() {
           <dl className="facts">
             <div>
               <dt>Operations</dt>
-              <dd>I ran inventory, dispatch, cash and customer service for an authorised HP Gas distributorship.</dd>
+              <dd>I ran inventory management, dispatch, cash and customer service for an authorised HP Gas LPG distributorship.</dd>
             </div>
             <div>
               <dt>Team</dt>
@@ -231,6 +234,7 @@ function Skills() {
       beats={[
         <div key="a">
           <h2 className="display h2">Every gear here has done real work.</h2>
+          <p className="mt-4">Operations and supply chain skills, and where I used each one.</p>
           <ul className="skills">
             {skills.map((s, i) => (
               <li key={s.id}>
@@ -351,7 +355,7 @@ function Contact() {
       beats={[
         <div key="a">
           <h2 className="display h2">{company ? `${company}, let’s connect.` : "Let’s connect."}</h2>
-          <p className="lead mt-4">I&rsquo;m looking for a summer internship in operations or supply chain.</p>
+          <p className="lead mt-4">I&rsquo;m looking for a summer internship in operations or supply chain management.</p>
           <ul className="proofs">
             {segments[segment].proof.map((key) => (
               <li key={key}>

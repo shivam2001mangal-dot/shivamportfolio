@@ -3,8 +3,11 @@ import Link from "next/link";
 import { zones } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "How this site was marketed | Shivam Mangal",
+  title: "How this site was marketed",
   description: "The segmentation, positioning and marketing mix behind Shivam Mangal's portfolio.",
+  alternates: { canonical: "/strategy" },
+  // Written for the class. Recruiters searching the name should land on the portfolio itself.
+  robots: { index: false, follow: true },
 };
 
 const SEGMENTS = [
